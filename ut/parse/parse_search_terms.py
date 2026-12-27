@@ -524,7 +524,7 @@ def print_failure(search_term, failure_type):
 
 
 if __name__ == '__main__':
-    # os.environ['MS_DATA']='/Users/mattjmorris/Dropbox/Dev/py/data/'
+    # os.environ['MS_DATA']='/path/to/data/'
     # pst = ParseSearchTerms.for_semantics_cloud('sem_cloud_local')
     # s3 = S3('ut-slurps', 'to-slurp_raw')
 
