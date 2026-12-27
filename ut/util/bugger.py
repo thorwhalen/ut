@@ -12,7 +12,6 @@ PROJECT_PATH = get_environment_variable('PY_PROJ_FOLDER')
 # PROJECT_PATH = os.path.dirname(os.path.dirname(os.path.dirname(os.path.realpath(__file__))))
 
 # THOR_KHAN_CODE_PATH = "/D/Dropbox/dev/py/proj/khan/"
-# MATT_KHAN_CODE_PATH = "/Users/mattjmorris/Dev/python/khan/"
 
 pdbrc_file = '.pdbrc'
 

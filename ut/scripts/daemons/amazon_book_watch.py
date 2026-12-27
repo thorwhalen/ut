@@ -27,33 +27,17 @@ import pandas as pd
 frequency_in_hours = 1
 time_of_day_to_send_email = 8
 
+# Example only: to run this, use titles that are in AmazonBookWatch's watch_list
 spec = {
-    'Vanessa Able': {
+    'Jane Example': {
         'title_country_list': [
-            {'title': 'Never mind the bullocks', 'country': 'co.uk'},
-            {'title': 'Never mind the bullocks', 'country': 'com'},
-            {'title': 'The Nanologues', 'country': 'in'},
+            {'title': 'An Example Book', 'country': 'co.uk'},
+            {'title': 'An Example Book', 'country': 'com'},
+            {'title': 'Another Example Book', 'country': 'in'},
         ],
-        'subscriber_emails': ['vanessa.able@gmail.com', 'thor@mscoms.com'],
+        'subscriber_emails': ['jane@example.com', 'thor@mscoms.com'],
     }
 }
-
-# 'Miriam Williams': {'title_country_list': [
-#     {'title': "Heaven's Harlots (Paperback)", 'country': 'com'},
-#     {'title': "Heaven's Harlots (Hardcover)", 'country': 'com'},
-#     {'title': "Women on Ice", 'country': 'com'}
-# ],
-#             'subscriber_emails': ['miriamboeri@gmail.com', 'thor@mscoms.com']
-# }
-
-# 'Julia Cooke': {'title_country_list': [
-#     {'title': 'The Other Side of Paradise', 'country': 'com'},
-#     {'title': 'The Other Side of Paradise', 'country': 'co.uk'}
-# ],
-#             'subscriber_emails': ['julia.cooke@gmail.com', 'thor@mscoms.com']
-# }
-
-# subscriber_emails = ['vanessa.able@gmail.com', 'thor@mscoms.com']
 
 abw = AmazonBookWatch()
 while True:
